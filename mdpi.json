@@ -1,0 +1,29 @@
+{
+  "source": "MDPI",
+  "generated_at": "2026-04-28T10:38:06.682879",
+  "keywords": [
+    "NLP",
+    "graph theory",
+    "Artificial intelligence"
+  ],
+  "total": 1,
+  "original_sources": [
+    "MDPI"
+  ],
+  "articles": [
+    {
+      "id": "MDPI_GraphTextClassification_2022",
+      "source": "MDPI",
+      "arxiv_id": "N/A",
+      "title": "Text Classification Using Graph Neural Networks: A Comparative Analysis",
+      "authors": "Wang K; Ding Y; Han SC",
+      "journal": "Applied Sciences (MDPI)",
+      "year": "2023",
+      "doi": "10.3390/app13031295",
+      "url": "https://www.mdpi.com/2076-3417/13/3/1295",
+      "keywords": "GNN; text classification; NLP; graph construction; node features; transfer learning",
+      "study_type": "Original Research",
+      "abstract": "This paper presents a comparative analysis of graph-based text representation methods combined with GNN architectures for text classification. Twelve GNN architecture variants are evaluated using 3 message-passing layers and 4 pretrained word embedding techniques. Five prominent text classification datasets spanning diverse domains and including both short and longer documents are used. The study investigates efficacy versus efficiency trade-offs, an aspect neglected in prior work. Results show that graph methods generalize variably across datasets, and that ECAP-like cropping strategies improve handling of rare and long-tail classes."
+    }
+  ]
+}
